@@ -77,25 +77,25 @@ The webhook URL should look something like `https://discord.com/api/webhooks/700
 <br>
 
 ### 4. Enable Discord Notifications
-Open the configuration file for your copy of the damage logs addon:<br>
-`lua/damagelogs/config/config.lua`
+Open the configuration file for the damage logs addon:<br>
+`garrysmod/data/damagelog/config.json`
 
 
 Find the following line:
-```lua
-Damagelog.DiscordWebhookMode = 0
+```
+"DiscordWebhookMode": 0.0,
 ```
 
 And replace it with:
-```lua
-Damagelog.DiscordWebhookMode = 2
+```
+"DiscordWebhookMode": 2,
 ```
 
 <br>
 
 If you only want report notifications when there are no admins online, replace the line above with:<br>
-```lua
-Damagelog.DiscordWebhookMode = 1
+```
+"DiscordWebhookMode": 1,
 ```
 
 <br><br>
