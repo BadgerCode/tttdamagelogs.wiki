@@ -8,18 +8,23 @@ The following events will result in a Discord notification:
 * Report Conclusion Changed (by an admin)
 
 ## Example
-Badger reports Bot01:<br>
-![report-submitted](https://i.imgur.com/3wsIjfr.png)
+Badger reports Bot02:<br>
+![report-submitted](https://i.imgur.com/OkRUU3Z.png)
 
-Bot01 responds, but Badger decides to keep the report:<br>
-![report-kept](https://i.imgur.com/k1a4Nek.png)
+Bot02 responds, but Badger decides to keep the report:<br>
+![report-kept](https://i.imgur.com/yugwNgf.png)
 
 The admin Badger handles the report and sets the status to "Finished":<br>
-![report-finished](https://i.imgur.com/kHZtEDu.png)
+![report-finished](https://i.imgur.com/SLWuQeY.png)
+
+
+### Report Forgiven
+If a player decides to cancel a report:<br>
+![report-cancelled](https://i.imgur.com/ausC0M5.png)
 
 <br>
 
-For more examples, see [this imgur album](https://imgur.com/a/kKgondH).
+For more examples, see [this album](https://imgur.com/a/ui9v9sd).
 
 <br><br>
 
